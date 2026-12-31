@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 308544,
-    "path": "\\\\?\\C:\\github\\poiesis\\canberra-garema-place-civic-pavilion\\dist\\canberra-garema-place-civic-pavilion.10d",
+    "path": "\\/?/<workspace>/poiesis/canberra-garema-place-civic-pavilion/dist/canberra-garema-place-civic-pavilion.10d",
     "sha256": "eada468922f4484c11911e1b1370023c39c90669e1b6f28e0f495b74d0498f8e"
   },
   "textures": {
