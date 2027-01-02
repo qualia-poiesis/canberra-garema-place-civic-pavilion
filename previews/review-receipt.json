@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 932096,
-    "path": "\\\\?\\C:\\github\\poiesis\\canberra-garema-place-civic-pavilion\\dist\\canberra-garema-place-civic-pavilion.10d",
+    "path": "canberra-garema-place-civic-pavilion/dist/canberra-garema-place-civic-pavilion.10d",
     "sha256": "dd417803f31e76ba6a3fb18a9bfafab673d22236681579cd5f33927c5b0ddcb2"
   },
   "textures": {
     "asset_key": "outputs/canberra-garema-place-civic-pavilion.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\canberra-garema-place-civic-pavilion\\dist\\canberra-garema-place-civic-pavilion.hmc",
+    "hmc_path": "canberra-garema-place-civic-pavilion/dist/canberra-garema-place-civic-pavilion.hmc",
     "hmc_sha256": "a6883d6ccb846311081e6eb2ec4918190a74b06e6c3bdb0598be1edca6bcf59d",
     "requested": 0,
     "resident": 0
