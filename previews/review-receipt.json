@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      183.75,
-      32.279998779296875,
-      183.75
+      187.40870666503906,
+      32.685874938964844,
+      187.40870666503906
     ],
     "bounds_min": [
-      -183.75,
-      0.0,
-      -183.75
+      -187.40870666503906,
+      -0.5012500286102295,
+      -187.40870666503906
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 734.7887573242188,
+    "camera_distance": 749.4425659179688,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      16.139999389648438,
+      16.09231185913086,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 734.7887573242188,
+    "requested_camera_distance": 749.4425659179688,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 18320,
-    "vertex_count": 9348,
+    "triangle_count": 65472,
+    "vertex_count": 32924,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 308544,
-    "path": "\\/?/<workspace>/poiesis/canberra-garema-place-civic-pavilion/dist/canberra-garema-place-civic-pavilion.10d",
-    "sha256": "eada468922f4484c11911e1b1370023c39c90669e1b6f28e0f495b74d0498f8e"
+    "bytes": 932096,
+    "path": "\\\\?\\C:\\github\\poiesis\\canberra-garema-place-civic-pavilion\\dist\\canberra-garema-place-civic-pavilion.10d",
+    "sha256": "dd417803f31e76ba6a3fb18a9bfafab673d22236681579cd5f33927c5b0ddcb2"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/canberra-garema-place-civic-pavilion.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\canberra-garema-place-civic-pavilion\\dist\\canberra-garema-place-civic-pavilion.hmc",
+    "hmc_sha256": "a6883d6ccb846311081e6eb2ec4918190a74b06e6c3bdb0598be1edca6bcf59d",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 222955,
-      "camera_distance_applied": 734.7887573242188,
-      "camera_distance_requested": 734.7887573242188,
+      "bytes": 683069,
+      "camera_distance_applied": 749.4425659179688,
+      "camera_distance_requested": 749.4425659179688,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        16.139999389648438,
+        16.09231185913086,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "8c6b352a490d3557728ad3c89027dbb435dcc48663bb45f38f5749848c3005ea",
-      "width": 2048
+      "height": 768,
+      "sha256": "170f84cd19e4a4e7fe40b1f6a0b30b482e7ddcabdc462f05072be8461c1425a6",
+      "width": 768
     },
     {
-      "bytes": 162130,
-      "camera_distance_applied": 734.7887573242188,
-      "camera_distance_requested": 734.7887573242188,
+      "bytes": 674739,
+      "camera_distance_applied": 749.4425659179688,
+      "camera_distance_requested": 749.4425659179688,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        16.139999389648438,
+        16.09231185913086,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "5f138556a49cfabba7d69a2e9803ef81bb459c853139e62491cc2b48643bc54c",
-      "width": 2048
+      "height": 768,
+      "sha256": "ad6005a0acc8700b30ca3c6bdb418f8624a05e2b24bf95338886a6d07a12bd9b",
+      "width": 768
     },
     {
-      "bytes": 156345,
-      "camera_distance_applied": 734.7887573242188,
-      "camera_distance_requested": 734.7887573242188,
+      "bytes": 672733,
+      "camera_distance_applied": 749.4425659179688,
+      "camera_distance_requested": 749.4425659179688,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        16.139999389648438,
+        16.09231185913086,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "fe70b9cf05398436601bbedc21d84e62a8cba62321fc9bf9f74d2368e2eb5ffd",
-      "width": 2048
+      "height": 768,
+      "sha256": "64a48487137d65cf1003896426bc6ba57532fdb66df539da9eb055a2fe887919",
+      "width": 768
     }
   ]
 }
